@@ -13,6 +13,7 @@ CREATE TABLE IF NOT EXISTS orchestrator.migration_file_execution_detail (
     file_size INT8 NOT NULL,
     error_description TEXT,
     discard_file_name TEXT,
+    source_file_name TEXT,
     num_total_rows INT4,
     num_correctly_imported_rows INT4,
     creation_date TIMESTAMP NOT NULL DEFAULT now(),

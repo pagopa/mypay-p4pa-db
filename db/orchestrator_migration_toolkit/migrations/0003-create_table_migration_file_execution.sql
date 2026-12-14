@@ -26,8 +26,7 @@ CREATE TABLE IF NOT EXISTS orchestrator.migration_file_execution (
 
     CONSTRAINT file_exec_migration_fk FOREIGN KEY (migration_id)
         REFERENCES orchestrator.migration_execution(id)
-            ON DELETE CASCADE,
-    CONSTRAINT file_exec_unique UNIQUE (migration_id, file_type)
+            ON DELETE CASCADE
 );
 
 CREATE INDEX IF NOT EXISTS idx_migration_file_exec_status ON orchestrator.migration_file_execution(migration_id, status);
