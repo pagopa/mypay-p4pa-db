@@ -7,7 +7,7 @@ CREATE TABLE IF NOT EXISTS orchestrator.migration_execution (
     id UUID NOT NULL DEFAULT gen_random_uuid(),
     status VARCHAR(20) NOT NULL,
     file_type_count_completed INT4 NOT NULL,
-    ipaCodes TEXT NOT NULL,
+    ipa_codes TEXT NOT NULL,
     orchestration_mode VARCHAR(20) NOT NULL,
     action VARCHAR(20) NOT NULL,
     parent_execution_id UUID,
